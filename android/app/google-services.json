@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452506504888",
+    "project_id": "people-voice-3ae49",
+    "storage_bucket": "people-voice-3ae49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452506504888:android:0e72fb363dd5b8f154ae4d",
+        "android_client_info": {
+          "package_name": "com.example.people_voice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaROIncxD__7PChIhM2czK0yddwFuQDtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
